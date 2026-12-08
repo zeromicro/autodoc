@@ -2,6 +2,12 @@
 
 Append entries in reverse chronological order.
 
+## [2026-12-08] lint | go-zero upstream drift v1.11.0...master
+
+- Generated `docs-memory/reports/v1.11.0...master.md`.
+- Matched 1 documentation ownership area(s).
+- Review the report before editing public docs.
+
 ## [2026-12-01] lint | go-zero upstream drift v1.11.0...master
 
 - Generated `docs-memory/reports/v1.11.0...master.md`.
